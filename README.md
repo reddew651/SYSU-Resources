@@ -1,8 +1,10 @@
-# 中山大学学习资料与资源导航（SYSU Resources）
+# 中大资源库（SYSU Resources）
 
 整理中山大学各学院的课程笔记、期末复习资料、选课攻略、学长学姐经验、留学申请、绩点（GPA）换算、论文模板及免费教育资源。
 
 最初是自己找资料时顺手做的收藏，后来陆续补充了一些其他学院的资源。希望能帮大家少走一点弯路。欢迎同学补充，也欢迎纠错。
+
+**[在线浏览 · 中大资源库](https://reddew651.github.io/SYSU-Resources/)**
 
 [![Stars](https://img.shields.io/github/stars/reddew651/SYSU-Resources?style=flat-square)](https://github.com/reddew651/SYSU-Resources/stargazers) [![Last commit](https://img.shields.io/github/last-commit/reddew651/SYSU-Resources?style=flat-square)](https://github.com/reddew651/SYSU-Resources/commits/main)
 
