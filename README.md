@@ -1,12 +1,10 @@
-# SYSU Resources · 中山大学资源导航
+# 中山大学学习资料与资源导航（SYSU Resources）
 
-一份面向中山大学（Sun Yat-sen University, SYSU）学生的公开资源索引，优先整理分散在网上的学长学姐课程笔记、复习经验、选课攻略、升学工具与免费资源，同时保留常用校内服务入口。
+整理中山大学各学院的课程笔记、期末复习资料、选课攻略、学长学姐经验、留学申请、绩点（GPA）换算、论文模板及免费教育资源。
 
-希望大家少花一点时间找资料，多花一点时间学习。欢迎补充不同学院、校区和年级的优质资源。
+最初是自己找资料时顺手做的收藏，后来陆续补充了一些其他学院的资源。希望能帮大家少走一点弯路。欢迎同学补充，也欢迎纠错。
 
-**最近一次人工来源核查：2026-12-15。** 本轮重新核查了智科历史仓库、OpenISE 网站及新增升学资源的公开来源；其余资源沿用前版，登录后的权限、第三方文件授权及各项权益需另行确认。
-
-[![GitHub stars](https://img.shields.io/github/stars/reddew651/SYSU-Resources?style=flat-square)](https://github.com/reddew651/SYSU-Resources/stargazers) [![GitHub last commit](https://img.shields.io/github/last-commit/reddew651/SYSU-Resources?style=flat-square)](https://github.com/reddew651/SYSU-Resources/commits/main) [![Contributions welcome](https://img.shields.io/badge/contributions-welcome-16803c?style=flat-square)](https://github.com/reddew651/SYSU-Resources/issues)
+[![Stars](https://img.shields.io/github/stars/reddew651/SYSU-Resources?style=flat-square)](https://github.com/reddew651/SYSU-Resources/stargazers) [![Last commit](https://img.shields.io/github/last-commit/reddew651/SYSU-Resources?style=flat-square)](https://github.com/reddew651/SYSU-Resources/commits/main)
 
 ## 快速导航
 
@@ -18,14 +16,14 @@
 
 ## 课程与复习资料
 
-以下为学生维护的非官方公开索引，主要覆盖理工科。课程资料通常具有学期与教师版本差异；请优先使用原创笔记、合法开放资料及获授权的往年复习材料，不使用正在考核的答案。公开链接不等于仓库内所有文件均获授权。
+以学长学姐整理的课程笔记和学习经验为主，目前理工科资料较多。往届资料仅供复习参考，注意课程版本及资料授权。
 
-### 智能工程、人工智能与电子信息
+### 智能工程学院（智能科学与技术、智慧交通）、人工智能与电子信息
 
 | 资源 | 内容 |
 | --- | --- |
 | [OpenISE](https://github.com/changyicheng1234/OpenISE) · [在线阅读](https://openise.pages.dev/) | 按年级及学期组织的工科公共课、智能科学与技术、智慧交通课程攻略；含大三深度学习、计算机视觉、分布式计算、移动机器人规划等目录 |
-| [sysu-junior-ise-study](https://github.com/yemq3/sysu-junior-ise-study) | 往届智科大三课程笔记及作业参考；历史资料，已通过 GitHub 核实为公开仓库 |
+| [sysu-junior-ise-study](https://github.com/yemq3/sysu-junior-ise-study) | 中大智能科学与技术专业大三课程笔记及往届作业参考 |
 | [SYSU-Data-structure](https://github.com/Azreal7/SYSU-Data-structure) | 数据结构课程笔记及知识点总结，学生原创整理 |
 | [Enderfga](https://github.com/Enderfga/Enderfga) | 往届本科生的 AI、C++、自动驾驶等课程及实践项目合集 |
 | [dkhonker/sysu](https://github.com/dkhonker/sysu) | 往届智能工程课程资料：高等数学、概率论、数据结构、人工智能编程语言等 |
@@ -49,7 +47,7 @@
 
 | 资源 | 内容 |
 | --- | --- |
-| [中山大学课程攻略共享计划](https://azenann.github.io/sysuclass/) | 初期项目，已建立数学分析、高等代数课程目录；强调原创或授权投稿 |
+| [中山大学课程攻略共享计划](https://azenann.github.io/sysuclass/) | 数学分析、高等代数等课程攻略，欢迎原创或授权投稿 |
 
 ### 其他学院与学长学姐经验
 
@@ -161,30 +159,18 @@
 | [本科生奖学金管理办法](https://xgb.sysu.edu.cn/article/154) | 官方奖学金政策；申报以当年通知为准 |
 | [Survive-SYSU-SECE-Manual](https://github.com/Redem-cat/Survive-SYSU-SECE-Manual) | 学生整理的 EE/CS 学业、校园生活及就业经验（非官方） |
 
-## 待补充与旧链接寻回
-
-- 原有智科大三资料及数据结构笔记已恢复，2026-12-15 经 GitHub 接口核实仓库公开且 README 可读。
-- 原选课推荐腾讯文档暂未能确认可公开访问；欢迎提供原作者公开的新地址。
-- 欢迎推荐中大同学自制的 GPA 工具、选课攻略、各学院往届笔记与留学经验网站。社交平台上的公开分享也可以投稿，优先提供原作者公开链接，避免转发私人网盘或未经授权文件。
-
 ## 参与贡献
 
-如果你发现新的资源、失效链接或分类错误，欢迎 [提交 Issue](https://github.com/reddew651/SYSU-Resources/issues/new) 或 [编辑 README 发起 Pull Request](https://github.com/reddew651/SYSU-Resources/edit/main/README.md)。
+有好用的课程资料、选课攻略、留学经验，或者发现链接失效，欢迎 [提交 Issue](https://github.com/reddew651/SYSU-Resources/issues/new/choose) 或 [发起 Pull Request](https://github.com/reddew651/SYSU-Resources/edit/main/README.md)。
 
-普通贡献者无需申请仓库写权限：可直接提交 Issue，或 Fork 后发起 PR；维护者审核通过后再合并。详细规则见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+目前理工科资源比较多，希望其他学院、校区的同学也能一起补充。投稿时请注明原始链接、适用专业或年级，以及访问条件。详细说明见 [贡献指南](https://github.com/reddew651/SYSU-Resources/blob/main/CONTRIBUTING.md)。
 
-推荐格式：
-
-- 资源名称及公开链接
-- 所属学院、课程或适用人群
-- 一句话说明资源内容；如涉及特定年级或校区，请注明
-
-优先收录公开、具有长期使用价值的资源，保留原作者与原始链接，不重复搬运资料。不收录未授权的内部资料、个人隐私、正在考核的答案、绕过校园认证或预约规则的工具。课程资料仅供合规复习和学习，不用于替代独立完成作业或违反考试要求。
+目前还在寻找早期选课推荐文档、中大留学经验手册及中大专用 GPA 工具的有效公开地址。
 
 ## 说明
 
-- 第三方资源由原作者维护，版权和使用条件以原站点为准；本项目只做索引，不代表为每份资料的准确性、授权状态或持续可用性背书。
-- 历史经验和模板可能不适用当前学期，使用前请核对学校或学院最新规定。
-- 对需要更正或移除的链接，欢迎通过 Issue 联系。
+本项目为学生自行整理的非官方资源索引，只收录链接，不搬运未经授权的资料。教务政策、毕业要求及软件许可等以官方最新通知为准。往届资料仅供合规学习参考，请勿用于违反课程考核要求。
 
-如果这份导航帮你找到了有用的资料，欢迎 Star 收藏，也欢迎分享给有需要的同学。
+最近一次来源核查：2026-12-15。部分旧资料、校内登录服务及第三方文件仍需使用者核实。若有版权、隐私或链接问题，请通过 Issue 联系维护者。
+
+觉得有用的话，欢迎 Star 收藏或分享给同学。
