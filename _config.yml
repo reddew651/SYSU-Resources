@@ -1,0 +1,11 @@
+title: 中山大学学习资料与资源导航
+description: 中山大学 SYSU 学长学姐课程笔记、期末复习、选课攻略、智能科学与技术课程资料、留学申请、GPA、论文模板及免费教育资源。
+url: https://reddew651.github.io
+baseurl: /SYSU-Resources
+lang: zh-CN
+markdown: kramdown
+kramdown:
+  input: GFM
+exclude:
+  - CONTRIBUTING.md
+  - README.md
