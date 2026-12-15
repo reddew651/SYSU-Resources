@@ -57,6 +57,22 @@
 | --- | --- |
 | [航空航天学院生存手册](https://yigebande.github.io/SYSU-SAA-Survival-Manual/) | 学长编写的课程学习经验、四六级、数学及编程工具、科研与校园经验；不直接提供教师课件及作业答案 |
 
+## 留学申请与绩点工具
+
+以下区分学校官方材料办理、免费参考工具和学生经验平台。第三方换算结果不是学校出具的正式成绩证明；申请以目标院校要求为准。
+
+| 资源 | 内容 |
+| --- | --- |
+| [本科生学籍管理规定（2025）](https://marine.sysu.edu.cn/article/10375) | 学校现行文件之一，查询课程成绩、绩点及学籍规则；注意适用年级及后续修订 |
+| [成绩单及相关证明](https://jwb.sysu.edu.cn/cat/220) | 中英文成绩单、在学证明、绩点排名证明办理；在读学生有免费份数，超额及毕业后按规定收费 |
+| [电子证明平台办理说明](https://jwb.sysu.edu.cn/article/2837) | 官方电子成绩单、证明及向申请院校发送材料的指引 |
+| [本科国际化学习](https://jwb.sysu.edu.cn/cat/229) | 交换、联合培养、学分认定及成绩转换相关问答 |
+| [WES iGPA Calculator](https://apps.wes.org/igpa-calculator/) | 免费美制 4.0 GPA 估算工具，可能需要注册；不等同正式 WES 认证 |
+| [Open CS Application](https://opencs.app/) | 计算机留学申请经验、案例及项目资料，非中大专属；社区公开分享 |
+| [Global CS](https://global-cs-application.github.io/) | 欧洲、香港及新加坡计算机方向留学项目参考；信息以目标学校官网为准 |
+
+> 中大计算机学院曾发起留学经验共享「卓越手册」编写项目（[2018 年原始通知](https://cse.sysu.edu.cn/article/1840)）；暂未核实手册公开成品网址，欢迎知情同学补充。
+
 ## 校内常用入口
 
 | 资源 | 内容 |
@@ -122,7 +138,6 @@
 | [信息素养通识教程](https://www.icourse163.org/course/SYSU-1001936003) | 中大信息检索与信息素养课程；认证证书可能收费 |
 | [逸仙智课平台](https://aic.sysu.edu.cn/) | 学校智慧教学平台；具体课程访问由校内权限决定 |
 | [教务部慕课说明](https://jwb.sysu.edu.cn/article/1654) | 了解学校开放课程及常用慕课平台 |
-
 | [人工智能原理与实践](https://www.icourse163.org/course/SYSU-1463217175) | 中山大学教师公开慕课；学习权限及证书费用以平台为准 |
 
 ## 新生与校园生活
@@ -135,22 +150,6 @@
 | [迎新服务指南](https://inc.sysu.edu.cn/article/1181) | 2022 年历史迎新指南；当年报到安排须以最新通知为准 |
 | [学生宿舍住宿管理指引](https://xgb.sysu.edu.cn/article/441) | 官方住宿管理规定；办理前核对现行版本 |
 | [心理健康教育咨询中心](https://psycorner.sysu.edu.cn/mhecc/about/zxjj/4827616fed4c4abdade354c7565aefaa.htm) | 学校心理健康支持机构介绍 |
-
-## 留学申请与绩点工具
-
-以下区分学校官方材料办理、免费参考工具和学生经验平台。第三方换算结果不是学校出具的正式成绩证明；申请以目标院校要求为准。
-
-| 资源 | 内容 |
-| --- | --- |
-| [本科生学籍管理规定（2025）](https://marine.sysu.edu.cn/article/10375) | 学校现行文件之一，查询课程成绩、绩点及学籍规则；注意适用年级及后续修订 |
-| [成绩单及相关证明](https://jwb.sysu.edu.cn/cat/220) | 中英文成绩单、在学证明、绩点排名证明办理；在读学生有免费份数，超额及毕业后按规定收费 |
-| [电子证明平台办理说明](https://jwb.sysu.edu.cn/article/2837) | 官方电子成绩单、证明及向申请院校发送材料的指引 |
-| [本科国际化学习](https://jwb.sysu.edu.cn/cat/229) | 交换、联合培养、学分认定及成绩转换相关问答 |
-| [WES iGPA Calculator](https://apps.wes.org/igpa-calculator/) | 免费美制 4.0 GPA 估算工具，可能需要注册；不等同正式 WES 认证 |
-| [Open CS Application](https://opencs.app/) | 计算机留学申请经验、案例及项目资料，非中大专属；社区公开分享 |
-| [Global CS](https://global-cs-application.github.io/) | 欧洲、香港及新加坡计算机方向留学项目参考；信息以目标学校官网为准 |
-
-> 中大计算机学院曾发起留学经验共享「卓越手册」编写项目（[2018 年原始通知](https://cse.sysu.edu.cn/article/1840)）；暂未核实手册公开成品网址，欢迎知情同学补充。
 
 ## 升学、实习与就业
 
