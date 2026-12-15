@@ -56,6 +56,7 @@
 | 资源 | 内容 |
 | --- | --- |
 | [航空航天学院生存手册](https://yigebande.github.io/SYSU-SAA-Survival-Manual/) | 学长编写的课程学习经验、四六级、数学及编程工具、科研与校园经验；不直接提供教师课件及作业答案 |
+| [Survive-SYSU-SECE-Manual](https://github.com/Redem-cat/Survive-SYSU-SECE-Manual) | 学生整理的 EE/CS 学业、校园生活及就业经验（非官方） |
 
 ## 留学申请与绩点工具
 
@@ -64,15 +65,11 @@
 | 资源 | 内容 |
 | --- | --- |
 | [本科生学籍管理规定（2025）](https://marine.sysu.edu.cn/article/10375) | 学校现行文件之一，查询课程成绩、绩点及学籍规则；注意适用年级及后续修订 |
-| [成绩单及相关证明](https://jwb.sysu.edu.cn/cat/220) | 中英文成绩单、在学证明、绩点排名证明办理；在读学生有免费份数，超额及毕业后按规定收费 |
-| [中山大学电子证明平台](https://ecert.sysu.edu.cn/) | 官方电子成绩单、在读证明、绩点排名等学业证明办理；按身份登录，支持可信电子版及官方邮件发送 |
-| [电子证明平台办理说明](https://jwb.sysu.edu.cn/article/2837) | 官方电子成绩单、证明及向申请院校发送材料的指引 |
+| [中山大学电子证明平台](https://ecert.sysu.edu.cn/) · [办理指引（含纸质版）](https://jwb.sysu.edu.cn/cat/220) · [常见问题](https://inc.sysu.edu.cn/cat/215) | 申请电子成绩单、在读证明、绩点证明等，可下载可信电子版或由学校官方邮箱发送；纸质版、收费和身份要求见指引 |
 | [本科国际化学习](https://jwb.sysu.edu.cn/cat/229) | 交换、联合培养、学分认定及成绩转换相关问答 |
 | [WES iGPA Calculator](https://apps.wes.org/igpa-calculator/) | 免费美制 4.0 GPA 估算工具，可能需要注册；不等同正式 WES 认证 |
 | [Open CS Application](https://opencs.app/) | 计算机留学申请经验、案例及项目资料，非中大专属；社区公开分享 |
 | [Global CS](https://global-cs-application.github.io/) | 欧洲、香港及新加坡计算机方向留学项目参考；信息以目标学校官网为准 |
-
-> 中大计算机学院曾发起留学经验共享「卓越手册」编写项目（[2018 年原始通知](https://cse.sysu.edu.cn/article/1840)）；暂未核实手册公开成品网址，欢迎知情同学补充。
 
 ## 校内常用入口
 
@@ -82,12 +79,10 @@
 | [统一门户](https://portal.sysu.edu.cn) | 校内系统和办事服务（NetID 登录） |
 | [教务部](https://jwb.sysu.edu.cn/) | 本科教学通知、学籍、成绩及相关证明 |
 | [本科教务系统](https://jwxt.sysu.edu.cn) | 选课、课表、成绩查询（NetID 登录） |
-| [本科教务信息平台](https://jwb.sysu.edu.cn/portal) | 本科教务公开信息 |
 | [校历](https://www.sysu.edu.cn/index/xl.htm) | 学期安排、教学周及假期 |
-| [网络与信息中心](https://inc.sysu.edu.cn/) | 校园网、信息系统、技术支持 |
 | [大学服务中心 USC](https://usc.sysu.edu.cn/) | 官网列出的校内办事入口；校内授权 |
-| [学生邮箱服务](https://inc.sysu.edu.cn/service/mail) | 免费学生及校友邮箱服务说明；按身份开通 |
-| [党委学生工作部](https://xgb.sysu.edu.cn/) | 奖助学金、学生发展、宿舍及学生事务 |
+| [学生邮箱服务](https://inc.sysu.edu.cn/service/mail) · [申请及常见问题](https://inc.sysu.edu.cn/cat/165) | 学生及校友免费邮箱，按学校要求申请或启用 |
+| [党委学生工作部](https://xgb.sysu.edu.cn/) · [本科生奖学金政策](https://xgb.sysu.edu.cn/article/154) | 奖助学金、学生发展及学生事务；申报以当年通知为准 |
 | [研究生院](https://graduate.sysu.edu.cn/) | 研究生培养、学籍、学位和招生通知 |
 
 ## 论文、报告与演示模板
@@ -98,8 +93,7 @@
 | --- | --- |
 | [sysu-thesis](https://github.com/SYSU-SCC/sysu-thesis) | 毕业论文 LaTeX 模板 |
 | [SYSU_Thesis_Postgraduate](https://github.com/Chenjy0212/SYSU_Thesis_Postgraduate) | 研究生学位论文 LaTeX 模板 |
-| [SYSU_Report_Template](https://github.com/Nelson-Cheung/SYSU_Report_Template) | 实验报告 LaTeX 模板 |
-| [SYSU_report_latex_template](https://github.com/Shigurefumi/SYSU_report_latex_template) | 实验报告 LaTeX 模板（另一实现） |
+| [SYSU_Report_Template](https://github.com/Nelson-Cheung/SYSU_Report_Template) · [另一款 LaTeX 模板](https://github.com/Shigurefumi/SYSU_report_latex_template) | 实验报告 LaTeX 模板，两种实现可按需选择 |
 | [sysu-report-typst](https://github.com/zijunwa/sysu-report-typst) | 轻量报告 Typst 模板 |
 | [SYSU-beamer-template](https://github.com/Nelson-Cheung/SYSU-beamer-template) | 学术演示 LaTeX Beamer 模板 |
 | [SYSU-PPT](https://github.com/sysuexam/SYSU-PPT) | PowerPoint 模板 |
@@ -109,13 +103,9 @@
 
 | 资源 | 内容 |
 | --- | --- |
-| [中山大学图书馆](https://library.sysu.edu.cn/) | 馆藏、数据库及图书馆服务 |
-| [图书馆新生指南](https://library.sysu.edu.cn/NewStudent) | 入馆、借阅与资源使用指南 |
-| [图书馆校外访问](https://library.sysu.edu.cn/vpn-visit) | CARSI、统一门户及校外学术资源访问 |
-| [VPN 服务说明](https://inc.sysu.edu.cn/service/vpn) | 校内授权；学生需开通并缴纳校园网使用费，不属于无条件免费服务 |
-| [软件资源及外购云服务](https://inc.sysu.edu.cn/cat/167) | 正版软件与云服务 FAQ；不同产品资格与费用各异 |
+| [中山大学图书馆](https://library.sysu.edu.cn/) · [新生使用指南](https://library.sysu.edu.cn/NewStudent) | 馆藏检索、借阅、数据库及入馆服务 |
+| [图书馆校外访问](https://library.sysu.edu.cn/vpn-visit) · [校园 VPN 说明](https://inc.sysu.edu.cn/service/vpn) | CARSI、统一门户及校外学术资源访问；校园 VPN 需校内授权，校园网费用按学校规定 |
 | [数据库与电子资源目录](https://library.sysu.edu.cn/basic/802) | 官方数据库检索入口，可筛选免费资源；部分内容需校内授权 |
-| [电子资源使用管理办法](https://library.sysu.edu.cn/article/462) | 学术数据库访问与合理使用规则 |
 
 ## 正版软件与学生教育权益
 
@@ -123,11 +113,8 @@
 
 | 资源 | 内容 |
 | --- | --- |
-| [中山大学软件与云服务](https://software.sysu.edu.cn/) | 学校正版软件总入口：微软、MATLAB、Adobe、WPS 365、Navicat 等；逐项核对授权范围 |
+| [中山大学软件与云服务](https://software.sysu.edu.cn/) · [授权说明](https://inc.sysu.edu.cn/service/software) | 正版软件入口，包含微软、MATLAB、Adobe、WPS 365、Navicat 等；资格、费用和毕业后许可范围以官方说明为准 |
 | [MATLAB & Simulink 校园版](https://software.sysu.edu.cn/matlabhome) | 学校提供在校师生校园许可，按官方说明安装 |
-| [软件及云服务说明](https://inc.sysu.edu.cn/service/software) | 各正版产品、适用资格及使用范围 |
-| [毕业离校软件许可提醒](https://inc.sysu.edu.cn/article/1677) | 学校购买的部分许可并非永久有效，离校前核对当前规则 |
-| [免费学生与毕业生邮箱 FAQ](https://inc.sysu.edu.cn/cat/165) | 按学校要求申请或启用免费邮箱 |
 | [GitHub Student Developer Pack](https://education.github.com/pack) | 第三方教育优惠；需学生身份审核，部分权益限时或限额 |
 | [JetBrains Student Pack](https://www.jetbrains.com/zh-cn/academy/student-pack/) | 学生可申请免费教育许可，仅限符合条款的学习、非商业用途 |
 
@@ -136,19 +123,13 @@
 | 资源 | 内容 |
 | --- | --- |
 | [中国大学 MOOC：中山大学](https://www.icourse163.org/university/SYSU) | 学校开设的慕课目录，按课程查看免费学习范围与证书费用 |
-| [信息素养通识教程](https://www.icourse163.org/course/SYSU-1001936003) | 中大信息检索与信息素养课程；认证证书可能收费 |
 | [逸仙智课平台](https://aic.sysu.edu.cn/) | 学校智慧教学平台；具体课程访问由校内权限决定 |
-| [教务部慕课说明](https://jwb.sysu.edu.cn/article/1654) | 了解学校开放课程及常用慕课平台 |
-| [人工智能原理与实践](https://www.icourse163.org/course/SYSU-1463217175) | 中山大学教师公开慕课；学习权限及证书费用以平台为准 |
 
 ## 新生与校园生活
 
 | 资源 | 内容 |
 | --- | --- |
-| [校园信息化服务攻略](https://inc.sysu.edu.cn/article/1190) | 2022 年官方历史指南；当前服务以统一门户和企业微信为准 |
 | [校园卡](https://inc.sysu.edu.cn/service/card) | 校园卡服务与使用说明 |
-| [校园地图使用指南](https://inc.sysu.edu.cn/article/1189) | 2022 年官方操作说明；当前入口以企业微信为准 |
-| [迎新服务指南](https://inc.sysu.edu.cn/article/1181) | 2022 年历史迎新指南；当年报到安排须以最新通知为准 |
 | [学生宿舍住宿管理指引](https://xgb.sysu.edu.cn/article/441) | 官方住宿管理规定；办理前核对现行版本 |
 | [心理健康教育咨询中心](https://psycorner.sysu.edu.cn/mhecc/about/zxjj/4827616fed4c4abdade354c7565aefaa.htm) | 学校心理健康支持机构介绍 |
 
@@ -159,8 +140,6 @@
 | [中山大学就业信息网](https://career.sysu.edu.cn) | 校招、宣讲会、就业指导 |
 | [中山大学毕业生求职手册](https://cv.jysd.com/672/career-manual/index) | 求职流程、就业服务及相关指引 |
 | [研究生招生章程](https://graduate.sysu.edu.cn/zsw/admissions-regulations) | 官方招生简章、参考书目及年度更新 |
-| [本科生奖学金管理办法](https://xgb.sysu.edu.cn/article/154) | 官方奖学金政策；申报以当年通知为准 |
-| [Survive-SYSU-SECE-Manual](https://github.com/Redem-cat/Survive-SYSU-SECE-Manual) | 学生整理的 EE/CS 学业、校园生活及就业经验（非官方） |
 
 ## 参与贡献
 
@@ -174,6 +153,6 @@
 
 本项目为学生自行整理的非官方资源索引，只收录链接，不搬运未经授权的资料。教务政策、毕业要求及软件许可等以官方最新通知为准。往届资料仅供合规学习参考，请勿用于违反课程考核要求。
 
-最近一次来源核查：2026-12-15。部分旧资料、校内登录服务及第三方文件仍需使用者核实。若有版权、隐私或链接问题，请通过 Issue 联系维护者。
+最近一次目录整理：2026-12-15。优先保留直接办事入口、独立课程资料及实用工具；同类入口合并，过时通知不单独收录。部分旧资料、校内登录服务及第三方文件仍需使用者核实。若有版权、隐私或链接问题，请通过 Issue 联系维护者。
 
 觉得有用的话，欢迎 Star 收藏或分享给同学。
