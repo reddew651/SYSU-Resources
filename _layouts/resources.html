@@ -11,22 +11,158 @@
 <meta property="og:title" content="{{ page.title | escape }}">
 <meta property="og:description" content="{{ page.description | escape }}">
 <meta property="og:url" content="{{ '/' | absolute_url }}">
+<meta name="theme-color" content="#f8f7f4">
 <style>
-:root{color-scheme:light dark;--bg:#fff;--fg:#24292f;--muted:#57606a;--line:#d0d7de;--soft:#f6f8fa;--link:#0969da}
-@media(prefers-color-scheme:dark){:root{--bg:#0d1117;--fg:#e6edf3;--muted:#9da7b3;--line:#30363d;--soft:#161b22;--link:#58a6ff}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
-main,header,footer{max-width:960px;margin:auto;padding:20px 24px}
-header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);gap:16px;font-size:14px}
-main{padding-top:24px;padding-bottom:40px}a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
-h1{font-size:clamp(24px,4vw,34px);line-height:1.35;margin:0 0 18px}h2{font-size:23px;border-bottom:1px solid var(--line);padding-bottom:8px;margin:34px 0 14px}h3{font-size:18px;margin-top:24px}
-table{border-collapse:collapse;width:100%;margin:12px 0 24px;table-layout:fixed}th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:var(--soft)}th:first-child,td:first-child{width:35%}
-blockquote{border-left:3px solid var(--line);padding-left:14px;margin:16px 0;color:var(--muted)}footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px}
-@media(max-width:600px){main,header,footer{padding-left:16px;padding-right:16px}th,td{padding:7px 8px;font-size:14px}th:first-child,td:first-child{width:40%}}
+:root{color-scheme:light;--bg:#f8f7f4;--paper:#fff;--fg:#252b29;--muted:#626d66;--line:#e4e6e0;--soft:#eeefe9;--accent:#21634a;--accent-soft:#e5f0e9;--shadow:0 3px 15px #283d2910;--width:1250px}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#161b19;--paper:#202723;--fg:#e9ede8;--muted:#abb8af;--line:#35423a;--soft:#29332e;--accent:#9dd4af;--accent-soft:#263e30;--shadow:none}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}button,input{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}svg{display:block;flex:none}button[hidden],section[hidden],article[hidden],div[hidden],a[hidden],h3[hidden],p[hidden]{display:none!important}
+.top{position:sticky;top:0;z-index:20;border-bottom:1px solid var(--line);background:var(--paper)}
+.top-inner{max-width:var(--width);margin:auto;min-height:64px;padding:10px 28px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{display:flex;align-items:center;gap:11px;color:var(--fg);font-weight:650;line-height:1.25}.brand:hover{text-decoration:none}.mark{width:35px;height:35px;background:var(--accent);color:var(--paper);border-radius:9px;display:grid;place-items:center;font:700 19px Georgia,serif}.brand small{display:block;font-size:10px;letter-spacing:1.5px;color:var(--muted);font-weight:600;margin-top:4px}.top-links{display:flex;align-items:center;gap:18px;font-size:13px;white-space:nowrap}.top-links a{color:var(--muted);display:flex;align-items:center;gap:6px}.top-links .contribute{color:var(--accent);font-weight:600}
+.shell{max-width:var(--width);margin:0 auto;padding:32px 28px 52px;display:grid;grid-template-columns:212px minmax(0,1fr);gap:36px;align-items:start}
+.sidebar{display:none;position:sticky;top:88px;max-height:calc(100vh - 108px);overflow:auto;padding:8px 6px 16px 0}.enhanced .sidebar{display:block}.sidebar-heading{font-size:11px;letter-spacing:1.7px;font-weight:650;color:var(--muted);margin:0 0 12px 12px}.nav-list{display:flex;flex-direction:column;gap:4px}.nav-list a{display:flex;justify-content:space-between;align-items:center;gap:6px;color:var(--muted);padding:9px 12px;border-radius:8px;font-size:13px;line-height:1.5}.nav-list a:hover,.nav-list a.active{background:var(--accent-soft);color:var(--accent);text-decoration:none}.nav-list a.active{font-weight:650}.nav-count{font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums}.side-note{margin:24px 12px 0;padding-top:18px;border-top:1px solid var(--line);font-size:12px;color:var(--muted);line-height:1.8}
+main{min-width:0}.hero{padding:30px 32px 28px;border:1px solid var(--line);border-radius:14px;background:var(--paper);position:relative;overflow:hidden}.hero:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--accent)}.eyebrow{font-size:11px;letter-spacing:2px;font-weight:650;color:var(--accent);margin:0 0 12px}.hero h1{font-size:clamp(25px,3.5vw,38px);letter-spacing:-.8px;line-height:1.35;margin:0 0 12px;font-weight:730}.hero-desc{font-size:15px;color:var(--muted);max-width:650px;margin:0 0 21px}.hero-meta{display:flex;gap:16px;align-items:center;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-bottom:20px}.hero-meta strong{font-size:18px;color:var(--fg);margin-right:4px;font-variant-numeric:tabular-nums}.hero-meta span+span{border-left:1px solid var(--line);padding-left:16px}
+.search-tools{display:none}.enhanced .search-tools{display:block}.searchbox{display:flex;gap:10px;align-items:center;border:1px solid var(--line);border-radius:9px;background:var(--bg);padding:4px 12px;color:var(--muted);min-height:48px}.searchbox:focus-within{border-color:var(--accent)}.searchbox input{border:0;outline:none!important;min-width:0;width:100%;background:transparent;color:var(--fg);font-size:15px;padding:7px 0}.searchbox input::placeholder{color:var(--muted);opacity:.85}.searchbox kbd{border:1px solid var(--line);border-radius:5px;padding:0 6px;font:12px/22px monospace;color:var(--muted)}.clear{border:0;background:none;color:var(--muted);padding:3px 6px;flex:none}.quick{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:13px 0 0;font-size:12px;color:var(--muted)}.quick button{background:transparent;border:1px solid var(--line);color:var(--accent);border-radius:6px;padding:3px 9px;font-size:12px}.quick button:hover{background:var(--accent-soft);border-color:var(--accent)}
+.result-bar{display:none;align-items:center;justify-content:space-between;gap:12px;color:var(--muted);font-size:13px;padding:18px 0 0}.enhanced .result-bar{display:flex}.result-bar a{font-size:12px}.source>h1:first-child{display:none}.enhanced .source>.intro-extra{display:none}.source h2{font-size:22px;line-height:1.4;margin:30px 0 12px;font-weight:670;letter-spacing:-.35px}.source h3{font-size:14px;line-height:1.6;color:var(--muted);margin:20px 0 10px;font-weight:650}.source p{font-size:14px;color:var(--muted);margin:9px 0 14px}.source blockquote{border-left:3px solid var(--line);padding-left:13px;margin:15px 0;color:var(--muted)}.source table{border-collapse:collapse;width:100%;margin:10px 0 22px;font-size:14px;table-layout:fixed}.source th,.source td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top;overflow-wrap:anywhere}.source th{background:var(--soft)}.source th:first-child,.source td:first-child{width:34%}
+.resource-section{margin-top:28px;scroll-margin-top:90px}.resource-section>h2{display:flex;align-items:center;gap:11px;margin:0 0 10px}.section-count{font-size:11px;font-weight:500;color:var(--muted);letter-spacing:0;background:var(--soft);padding:1px 8px;border-radius:20px;white-space:nowrap}.resource-group{margin:0 0 16px}.resource-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;margin:10px 0 16px}
+.resource-card{min-width:0;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:14px 15px 12px;transition:border-color .15s,box-shadow .15s;position:relative}.resource-card:hover{border-color:var(--accent);box-shadow:var(--shadow)}.card-top{display:flex;align-items:flex-start;gap:10px}.card-icon{background:var(--accent-soft);color:var(--accent);width:29px;height:29px;display:grid;place-items:center;border-radius:7px;flex:none}.card-name{font-size:14px;font-weight:650;line-height:1.5;overflow-wrap:anywhere;min-width:0;flex:1;padding-top:3px}.card-name a{color:var(--fg)}.card-name a:hover{color:var(--accent)}.card-arrow{color:var(--muted);padding:5px 0 0;opacity:.7}.resource-card .card-desc{margin:10px 0 9px;font-size:13px;color:var(--muted);line-height:1.65;overflow-wrap:anywhere}.card-host{font-size:11px;color:var(--muted);line-height:1.45;overflow-wrap:anywhere;display:flex;align-items:center;gap:5px}.card-extra{font-size:12px;font-weight:500;color:var(--accent);display:inline-block;margin-left:5px}
+.no-results{border:1px dashed var(--line);border-radius:12px;background:var(--paper);padding:34px 16px;text-align:center;margin-top:20px;color:var(--muted)}.no-results strong{color:var(--fg);font-size:17px}.no-results button{border:1px solid var(--line);background:var(--soft);color:var(--fg);border-radius:7px;padding:5px 15px;margin-top:8px}
+.footer{max-width:var(--width);margin:auto;border-top:1px solid var(--line);padding:20px 28px 32px;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}.footer a{color:var(--muted)}.mobile-nav{display:none}
+@media(max-width:900px){.shell{grid-template-columns:165px minmax(0,1fr);gap:22px;padding:24px 20px 40px}.top-inner{padding:10px 20px}.hero{padding:24px}.resource-grid{grid-template-columns:1fr}}
+@media(max-width:650px){html{scroll-padding-top:75px}.top-inner{padding:9px 16px;min-height:57px}.brand{font-size:13px;gap:8px}.brand small{font-size:9px}.mark{width:31px;height:31px}.top-links{gap:12px;font-size:12px}.top-links .contribute{display:none}.shell{display:block;padding:16px 14px 32px}.enhanced .sidebar{display:none}.enhanced .mobile-nav{display:flex;gap:7px;overflow:auto;white-space:nowrap;margin:14px 0 0;padding:3px 0 8px}.mobile-nav a{padding:5px 10px;background:var(--paper);border:1px solid var(--line);border-radius:7px;font-size:12px;color:var(--muted)}.hero{padding:22px 18px 19px;border-radius:11px}.hero h1{font-size:26px}.hero-desc{font-size:13px;margin-bottom:15px}.hero-meta{gap:10px;margin-bottom:16px}.hero-meta span+span{padding-left:10px}.searchbox kbd{display:none}.resource-section{margin-top:23px}.source h2{font-size:20px}.resource-grid{gap:9px}.resource-card{padding:13px}.source th,.source td{padding:7px;font-size:12px}.footer{padding:17px 15px 25px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
+<noscript><style>.shell{display:block;max-width:960px}.hero-meta{display:none}</style></noscript>
 </head>
 <body>
-<header><strong>SYSU Resources · 中山大学</strong><a href="https://github.com/reddew651/SYSU-Resources">GitHub 仓库</a></header>
-<main>{{ content }}</main>
-<footer>学生维护的非官方资源导航 · <a href="https://github.com/reddew651/SYSU-Resources/issues/new/choose">推荐资源 / 报告问题</a></footer>
+<header class="top"><div class="top-inner">
+<a class="brand" href="{{ '/' | relative_url }}"><span class="mark" aria-hidden="true">S</span><span>中山大学资源导航<small>SYSU RESOURCES</small></span></a>
+<div class="top-links"><a class="contribute" href="https://github.com/reddew651/SYSU-Resources/issues/new/choose">推荐资源</a><a href="https://github.com/reddew651/SYSU-Resources"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.64-1.25-1.64-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.15 1.72 1.15 1 1.72 2.63 1.22 3.27.93.1-.73.39-1.22.71-1.5-2.5-.28-5.13-1.25-5.13-5.56 0-1.23.44-2.23 1.15-3.02-.12-.28-.5-1.43.11-2.98 0 0 .94-.3 3.09 1.15a10.8 10.8 0 0 1 5.63 0c2.15-1.45 3.09-1.15 3.09-1.15.61 1.55.23 2.7.11 2.98.71.79 1.15 1.79 1.15 3.02 0 4.32-2.63 5.27-5.14 5.55.4.35.76 1.03.76 2.08v3.1c0 .3.2.65.78.54A11.25 11.25 0 0 0 12 .75Z"/></svg>GitHub</a></div>
+</div></header>
+<div class="shell">
+<aside class="sidebar" aria-label="资源分类"><p class="sidebar-heading">资源分类</p><nav id="category-nav" class="nav-list" aria-label="目录"></nav><p class="side-note">学生自行维护的非官方资源索引。欢迎分享学长学姐留下的好资料。<br><a href="https://github.com/reddew651/SYSU-Resources/issues/new/choose">补充资料或反馈失效链接</a></p></aside>
+<main>
+<section class="hero" aria-labelledby="page-title">
+<p class="eyebrow">SUN YAT-SEN UNIVERSITY / RESOURCES</p>
+<h1 id="page-title">中山大学学习资料与资源导航</h1>
+<p class="hero-desc">找课程笔记、期末复习资料、选课经验、留学攻略和校园免费资源。由中大学生整理，持续开放补充。</p>
+<div class="hero-meta"><span><strong id="resource-count">—</strong> 项资源</span><span><strong id="category-count">—</strong> 个分类</span><span>公开资源索引</span></div>
+<div class="search-tools">
+<div class="searchbox"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/></svg><input id="resource-search" type="search" autocomplete="off" placeholder="搜索课程、专业、资料或工具…" aria-label="搜索资源"><kbd aria-hidden="true">/</kbd><button class="clear" id="clear-search" type="button" hidden aria-label="清空搜索">清空</button></div>
+<div class="quick"><span>常用搜索</span><button type="button" data-query="智科">智科</button><button type="button" data-query="期末">期末复习</button><button type="button" data-query="GPA">GPA</button><button type="button" data-query="LaTeX">LaTeX</button><button type="button" data-query="免费">免费资源</button></div>
+</div>
+</section>
+<nav class="mobile-nav" id="mobile-nav" aria-label="资源分类"></nav>
+<div class="result-bar"><span id="search-status" role="status" aria-live="polite">全部资源</span><a href="https://github.com/reddew651/SYSU-Resources">查看原始目录 ↗</a></div>
+<div class="no-results" id="no-results" hidden><strong>没有找到匹配的资源</strong><p>试试其他课程名或更简短的关键词。</p><button type="button" id="reset-search">查看全部资源</button></div>
+<div id="source" class="source">
+{{ content }}
+</div>
+</main></div>
+<footer class="footer"><span>SYSU Resources · 非官方学生资源导航</span><span><a href="https://github.com/reddew651/SYSU-Resources">项目仓库</a> · <a href="https://github.com/reddew651/SYSU-Resources/issues/new/choose">反馈与贡献</a></span></footer>
+<script>
+(function(){
+  'use strict';
+  const source=document.getElementById('source');
+  const search=document.getElementById('resource-search');
+  if(!source||!search||!source.querySelector('table tbody tr'))return;
+  const normalize=s=>s.toLowerCase().normalize('NFKC').replace(/[\s\-_]+/g,'');
+  const icons={
+    code:'<path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-13-2 16"/>',
+    book:'<path d="M12 6c-2-2-5-3-9-2v15c4-1 7 0 9 2 2-2 5-3 9-2V4c-4-1-7 0-9 2zm0 0v15"/>',
+    link:'<path d="m10 13 4-4m-6 6-2 2a4 4 0 0 1-6-6l4-4a4 4 0 0 1 6 0m4 2 2-2a4 4 0 0 1 6 6l-4 4a4 4 0 0 1-6 0" transform="translate(1 0) scale(.95)"/>'
+  };
+  const svg=(name,size)=>'<svg width="'+size+'" height="'+size+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+icons[name]+'</svg>';
+  const arrow='<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>';
+  const make=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e};
+  const sections=[];
+  let section=null,group=null,skip=false;
+  const original=Array.from(source.children);
+  for(const node of original){
+    if(node.tagName==='H2'){
+      const title=node.textContent.trim();
+      if(title==='快速导航'){skip=true;section=null;group=null;node.classList.add('intro-extra');continue}
+      skip=false;group=null;
+      const el=make('section','resource-section');
+      el.id=node.id||'section-'+(sections.length+1);node.removeAttribute('id');
+      node.before(el);el.append(node);
+      section={el,title,heading:node,cards:[],groups:[],notes:[]};
+      sections.push(section);continue;
+    }
+    if(!section){node.classList.add('intro-extra');continue}
+    if(node.tagName==='H3'){
+      const g=make('div','resource-group');section.el.append(g);g.append(node);
+      group={el:g,title:node.textContent.trim(),cards:[]};section.groups.push(group);continue;
+    }
+    const parent=group?group.el:section.el;
+    if(node.tagName==='TABLE'){
+      const rows=Array.from(node.querySelectorAll('tbody tr')).filter(row=>row.cells.length>=2&&row.cells[0].querySelector('a[href]'));
+      if(!rows.length){parent.append(node);continue}
+      const grid=make('div','resource-grid');
+      for(const row of rows){
+        const links=Array.from(row.cells[0].querySelectorAll('a[href]'));
+        const url=links[0].href;let hostname='';
+        try{hostname=new URL(url).hostname.replace(/^www\./,'')}catch(e){}
+        const article=make('article','resource-card');
+        const top=make('div','card-top');
+        const icon=make('span','card-icon');icon.innerHTML=svg(hostname==='github.com'?'code':/课程|复习/.test(section.title)?'book':'link',17);
+        const name=make('div','card-name');
+        for(let i=0;i<links.length;i++){const a=links[i].cloneNode(true);if(i)a.classList.add('card-extra');name.append(a)}
+        const direction=make('span','card-arrow');direction.innerHTML=arrow;
+        top.append(icon,name,direction);
+        const desc=make('p','card-desc');for(const n of row.cells[1].childNodes)desc.append(n.cloneNode(true));
+        const host=make('div','card-host',hostname);
+        article.append(top,desc,host);grid.append(article);
+        const category=section.title+' '+(group?group.title:'');
+        let terms=name.textContent+' '+desc.textContent+' '+hostname+' '+category+' '+url;
+        if(/智能科学与技术|智能工程学院|OpenISE|sysu-junior-ise/i.test(terms))terms+=' 智科 ISE 智能工程';
+        if(/历年|试题|考试|复习/.test(terms))terms+=' 期末 考卷 真题';
+        if(/绩点|GPA|留学/i.test(terms))terms+=' 绩点 GPA 申请';
+        const card={el:article,terms:normalize(terms)};section.cards.push(card);if(group)group.cards.push(card);
+      }
+      parent.append(grid);node.remove();continue;
+    }
+    parent.append(node);section.notes.push(node);
+  }
+  const categories=sections.filter(s=>s.cards.length);
+  const total=categories.reduce((n,s)=>n+s.cards.length,0);
+  if(!total)return;
+  const nav=document.getElementById('category-nav'),mobile=document.getElementById('mobile-nav');
+  const all=make('a','active','全部资源');all.href='#page-title';all.dataset.target='all';nav.append(all);
+  const shortTitles={'课程与复习资料':'课程与复习','留学申请与绩点工具':'留学与绩点','校内常用入口':'校内入口','论文、报告与演示模板':'论文与报告模板','图书馆与科研':'图书馆与科研','正版软件与学生教育权益':'软件与教育权益','公开课程与自主学习':'公开课程','新生与校园生活':'新生与校园生活','升学、实习与就业':'升学与就业'};
+  for(const s of categories){
+    const count=make('span','section-count',String(s.cards.length)+' 项');s.heading.append(count);s.count=count;
+    const a=make('a','',shortTitles[s.title]||s.title);a.href='#'+s.el.id;a.dataset.target=s.el.id;const c=make('span','nav-count',String(s.cards.length));a.append(c);nav.append(a);s.nav=a;s.navCount=c;
+    const m=make('a','',shortTitles[s.title]||s.title);m.href=a.getAttribute('href');mobile.append(m);s.mobile=m;
+  }
+  for(const s of sections.filter(s=>!s.cards.length)){const a=make('a','',s.title);a.href='#'+s.el.id;nav.append(a);s.nav=a}
+  document.getElementById('resource-count').textContent=String(total);
+  document.getElementById('category-count').textContent=String(categories.length);
+  const clear=document.getElementById('clear-search'),status=document.getElementById('search-status'),empty=document.getElementById('no-results');
+  function filter(){
+    const q=search.value.trim();const tokens=q.toLowerCase().split(/\s+/).map(normalize).filter(Boolean);let matched=0;
+    for(const s of sections){
+      let count=0;
+      for(const c of s.cards){const ok=tokens.every(t=>c.terms.includes(t));c.el.hidden=!ok;if(ok)count++}
+      for(const g of s.groups)g.el.hidden=!!q&&!g.cards.some(c=>!c.el.hidden);
+      s.el.hidden=!!q&&!count;
+      for(const n of s.notes)n.hidden=!!q;
+      if(s.count)s.count.textContent=count+' 项';
+      if(s.navCount)s.navCount.textContent=String(count);
+      if(s.nav)s.nav.hidden=!!q&&!count;
+      if(s.mobile)s.mobile.hidden=!!q&&!count;
+      matched+=count;
+    }
+    clear.hidden=!q;empty.hidden=matched!==0;status.textContent=q?'找到 '+matched+' 项资源':'全部 '+total+' 项资源';
+  }
+  search.addEventListener('input',filter);
+  function reset(){search.value='';filter();search.focus()}
+  clear.addEventListener('click',reset);document.getElementById('reset-search').addEventListener('click',reset);
+  document.querySelectorAll('[data-query]').forEach(b=>b.addEventListener('click',()=>{search.value=b.dataset.query;filter();search.focus()}));
+  all.addEventListener('click',()=>{search.value='';filter()});
+  nav.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;nav.querySelectorAll('a').forEach(x=>x.classList.toggle('active',x===a))});
+  document.addEventListener('keydown',e=>{if(e.key==='/'&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName)&&!document.activeElement.isContentEditable){e.preventDefault();search.focus()}if(e.key==='Escape'&&document.activeElement===search)reset()});
+  document.documentElement.classList.add('enhanced');filter();
+})();
+</script>
 </body>
 </html>
