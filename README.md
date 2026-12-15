@@ -65,6 +65,7 @@
 | --- | --- |
 | [本科生学籍管理规定（2025）](https://marine.sysu.edu.cn/article/10375) | 学校现行文件之一，查询课程成绩、绩点及学籍规则；注意适用年级及后续修订 |
 | [成绩单及相关证明](https://jwb.sysu.edu.cn/cat/220) | 中英文成绩单、在学证明、绩点排名证明办理；在读学生有免费份数，超额及毕业后按规定收费 |
+| [中山大学电子证明平台](https://ecert.sysu.edu.cn/) | 官方电子成绩单、在读证明、绩点排名等学业证明办理；按身份登录，支持可信电子版及官方邮件发送 |
 | [电子证明平台办理说明](https://jwb.sysu.edu.cn/article/2837) | 官方电子成绩单、证明及向申请院校发送材料的指引 |
 | [本科国际化学习](https://jwb.sysu.edu.cn/cat/229) | 交换、联合培养、学分认定及成绩转换相关问答 |
 | [WES iGPA Calculator](https://apps.wes.org/igpa-calculator/) | 免费美制 4.0 GPA 估算工具，可能需要注册；不等同正式 WES 认证 |
