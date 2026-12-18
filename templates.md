@@ -12,16 +12,6 @@ end_heading: "## 图书馆与科研"
 section_heading: "论文、报告与演示模板"
 ---
 
-{% capture directory %}{% include_relative README.md %}{% endcapture %}
-{% assign parts = directory | split: page.start_heading %}
-{% assign after_start = parts[1] %}
-{% assign bounded = after_start | split: page.end_heading %}
 ## {{ page.section_heading }}
 
-{% if parts.size == 2 and bounded.size == 2 %}
-{{ bounded[0] | strip }}
-{% else %}
-目录正在维护，请返回[全部资源]({{ '/' | relative_url }})查看。
-{% endif %}
-
-中大资源库为学生维护的非官方索引。学校政策、课程安排与资料授权以原始来源为准。
+{% include topic-table.md %}
