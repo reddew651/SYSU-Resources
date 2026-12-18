@@ -14,6 +14,6 @@ section_heading: "计算机、软件工程及全校考试资料"
 
 ## {{ page.section_heading }}
 
-期末复习可先按课程名称在综合试卷索引中查找，再结合计算机或软件工程专业仓库的笔记。注意核对课程内容和版本。
+**中大计科和软工的往年试卷在哪？** 计算机学院可查 [SYSU_SDCS_Final_Exams](https://github.com/ConstHall/SYSU_SDCS_Final_Exams)，软件工程学院可查 [SYSU_SSE_Exams](https://github.com/DreamingLri/SYSU_SSE_Exams)。如果只知道课程名，可以先翻[全校课程目录]({{ '/courses/' | relative_url }})。
 
 {% include topic-table.md %}

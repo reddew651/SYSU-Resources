@@ -14,10 +14,10 @@ section_heading: "留学申请与绩点工具"
 
 ## {{ page.section_heading }}
 
-**需要学校直接发成绩单？** 先看目标院校要求的收件邮箱和文件格式，再到中山大学电子证明平台选择发送方式。需要密封纸质件时，先读办理指引。
+**中山大学留学申请怎么开成绩单和在读证明？** 在[中山大学电子证明平台](https://ecert.sysu.edu.cn/)申请。若目标院校要求学校直发，先核对收件邮箱和文件格式。需要纸质件时，查[教务部办理指引](https://jwb.sysu.edu.cn/cat/220)。
 
-**网申要求填 4.0 制 GPA？** 先确认对方是否接受原始成绩、是否指定换算机构。WES 工具只能估算，不能替代认证报告。
+**网申要求填 4.0 制 GPA，怎么换算？** 先确认目标院校是否接受原始成绩、是否指定换算机构。[WES iGPA](https://apps.wes.org/igpa-calculator/) 只能估算，不能替代认证报告。
 
-**想找选校案例？** Open CS Application 可按计算机方向看申请经历，关注欧洲和港新的同学还可以看 Global CS。两处都收录不同学校的投稿，不能直接当作中大往届录取数据。
+**去香港、新加坡读计算机硕士，哪里有申请案例？** [Open CS Application](https://opencs.app/) 有申请经历，[Global CS](https://global-cs-application.github.io/) 可查港新和欧洲项目。两处都有不同学校的投稿，不能直接当作中大往届录取数据。
 
 {% include topic-table.md %}

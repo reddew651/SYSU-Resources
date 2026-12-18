@@ -1,0 +1,17 @@
+---
+layout: null
+---
+# 中大资源库（SYSU Resources）
+
+> 中山大学（Sun Yat-sen University，SYSU）学生维护的非官方资源导航。学校办事要求以校方最新指引为准。往届课程笔记和申请案例由学生或社区提供。
+
+## 专题
+
+{% assign topics = site.pages | where: "topic", true | sort: "topic_order" -%}
+{% for topic in topics -%}
+- [{{ topic.heading }}]({{ topic.url | absolute_url }}): {{ topic.description }}
+{% endfor %}
+## 完整目录
+
+- [全部资源]({{ '/' | absolute_url }}): 包含校外访问、图书馆、宿舍、就业及研究生招生等入口。
+- [GitHub 项目](https://github.com/reddew651/SYSU-Resources): 资源原始目录、更新记录和纠错渠道。
