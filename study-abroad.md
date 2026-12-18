@@ -3,27 +3,21 @@ layout: resources
 topic: true
 topic_order: 4
 topic_label: "留学申请与绩点"
-heading: "中山大学留学申请经验、GPA 与成绩单办理"
-title: "中山大学留学申请经验、GPA 与成绩单办理｜中大资源库"
-description: "整理中山大学学生申请海外及港新升学时可参考的公开申请经验、绩点换算工具、电子成绩单和在读证明办理入口。"
+heading: "中山大学留学申请、GPA 换算与成绩单办理"
+title: "中山大学留学申请、GPA 换算与成绩单办理｜中大资源库"
+description: "申请海外、香港或新加坡的学校时，可以在这里查中大成绩证明办理流程、交换项目问答和计算机专业申请案例。"
 permalink: /study-abroad/
 start_heading: "## 留学申请与绩点工具"
 end_heading: "## 校内常用入口"
 section_heading: "留学申请与绩点工具"
 ---
 
-{% capture directory %}{% include_relative README.md %}{% endcapture %}
-{% assign parts = directory | split: page.start_heading %}
-{% assign after_start = parts[1] %}
-{% assign bounded = after_start | split: page.end_heading %}
 ## {{ page.section_heading }}
 
-准备申请时可先核实本校成绩与证明办理规则，再查看目标项目及公开申请经验。Open CS Application 与 Global CS 是面向计算机方向的通用社区资料，并非中大专属经验库；中大专属经验仍欢迎补充。
+**需要学校直接发成绩单？** 先看目标院校要求的收件邮箱和文件格式，再到中山大学电子证明平台选择发送方式。需要密封纸质件时，先读办理指引。
 
-{% if parts.size == 2 and bounded.size == 2 %}
-{{ bounded[0] | strip }}
-{% else %}
-目录正在维护，请返回[全部资源]({{ '/' | relative_url }})查看。
-{% endif %}
+**网申要求填 4.0 制 GPA？** 先确认对方是否接受原始成绩、是否指定换算机构。WES 工具只能估算，不能替代认证报告。
 
-中大资源库为学生维护的非官方索引。学校政策、课程安排与资料授权以原始来源为准。
+**想找选校案例？** Open CS Application 可按计算机方向看申请经历，关注欧洲和港新的同学还可以看 Global CS。两处都收录不同学校的投稿，不能直接当作中大往届录取数据。
+
+{% include topic-table.md %}

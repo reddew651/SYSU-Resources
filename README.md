@@ -1,10 +1,18 @@
 # 中大资源库（SYSU Resources）
 
-整理中山大学各学院的课程笔记、期末复习资料、选课攻略、学长学姐经验、留学申请、绩点（GPA）换算、论文模板及免费教育资源。
+中山大学学生的一站式资源导航，收录课程笔记、历年试卷、期末复习资料、选课攻略、留学申请经验、GPA 换算工具、论文模板和校园服务入口。
 
 最初是自己找资料时顺手做的收藏，后来陆续补充了一些其他学院的资源。希望能帮大家少走一点弯路。欢迎同学补充，也欢迎纠错。
 
-**[在线浏览 · 中大资源库](https://reddew651.github.io/SYSU-Resources/)**
+**[在线搜索全部资源](https://reddew651.github.io/SYSU-Resources/)**
+
+| 想找什么？ | 直接看专题 |
+| --- | --- |
+| 中山大学留学申请、出国交换、GPA 换算 | [办成绩单、在读证明，查港新和欧洲申请经验](https://reddew651.github.io/SYSU-Resources/study-abroad/) |
+| 中山大学期末复习、历年试卷与选课 | [按学院找课程](https://reddew651.github.io/SYSU-Resources/courses/) · [智科](https://reddew651.github.io/SYSU-Resources/intelligent-science/) · [计算机与软件工程](https://reddew651.github.io/SYSU-Resources/computer-science/) |
+| 中山大学教务系统、校历、校园邮箱 | [校内办事入口](https://reddew651.github.io/SYSU-Resources/campus/) |
+| 毕业论文、实验报告、答辩 PPT | [LaTeX、Typst 与演示模板](https://reddew651.github.io/SYSU-Resources/templates/) |
+| 正版软件、学生优惠 | [MATLAB、GitHub 学生包和 JetBrains](https://reddew651.github.io/SYSU-Resources/student-benefits/) |
 
 [![Stars](https://img.shields.io/github/stars/reddew651/SYSU-Resources?style=flat-square)](https://github.com/reddew651/SYSU-Resources/stargazers) [![Last commit](https://img.shields.io/github/last-commit/reddew651/SYSU-Resources?style=flat-square)](https://github.com/reddew651/SYSU-Resources/commits/main)
 
@@ -38,12 +46,12 @@
 | --- | --- |
 | [SYSU-Exam](https://github.com/sysuexam/SYSU-Exam) | 全校历年试卷及复习资料索引 |
 | [SYSU_Notebook](https://github.com/ysyisyourbrother/SYSU_Notebook) | 计算机学院本科及研究生课程笔记、复习资料 |
-| [SYSU_Courses](https://github.com/SleepingMonster/SYSU_Courses) | 计算机科学与技术课程资料 |
+| [SYSU_Courses](https://github.com/SleepingMonster/SYSU_Courses) | 计算机科学与技术课程资料，含计网、算法、数据库、并行计算、人工智能等资料 |
 | [SYSU_SDCS_Final_Exams](https://github.com/ConstHall/SYSU_SDCS_Final_Exams) | 计算机学院历年考试资料 |
-| [SYSU_Undergraduate](https://github.com/KONZEM/SYSU_Undergraduate) | 计算机科学与技术本科课程资料 |
+| [SYSU_Undergraduate](https://github.com/KONZEM/SYSU_Undergraduate) | 计算机本科部分课程的课件、作业与考试资料 |
 | [SYSU_SSE_Exams](https://github.com/DreamingLri/SYSU_SSE_Exams) | 软件工程学院历年考试资料 |
 | [SYSUCoursesNotes](https://github.com/YuZhuZhi/SYSUCoursesNotes) | 计算机本科课程 Markdown 笔记 |
-| [iathongc/SYSU](https://github.com/iathongc/SYSU) | 信息与计算科学课程笔记、实验与复习 |
+| [iathongc/SYSU](https://github.com/iathongc/SYSU) | 信息与计算科学（信计）的数学分析、数字电路、程序设计和数据结构等课程资料 |
 
 ### 数学与公共基础课
 
