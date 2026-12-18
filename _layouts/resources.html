@@ -7,13 +7,14 @@
 <title>{{ page.title | escape }}</title>
 <meta name="description" content="{{ page.description | escape }}">
 <meta name="robots" content="index, follow">
-<link rel="canonical" href="{{ '/' | absolute_url }}">
+{% if page.topic %}{% assign canonical_path = page.url %}{% else %}{% assign canonical_path = '/' %}{% endif %}
+<link rel="canonical" href="{{ canonical_path | absolute_url | escape }}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="中大资源库">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="{{ page.title | escape }}">
 <meta property="og:description" content="{{ page.description | escape }}">
-<meta property="og:url" content="{{ '/' | absolute_url }}">
+<meta property="og:url" content="{{ canonical_path | absolute_url | escape }}">
 <meta name="theme-color" content="#f7f7f2">
 <link rel="sitemap" type="application/xml" href="{{ '/sitemap.xml' | absolute_url }}">
 <style>
@@ -88,6 +89,10 @@ main{min-width:0}
 @media(max-width:800px){html{scroll-padding-top:76px}.top-inner{min-height:58px;padding:10px 18px}.brand{font-size:13px}.brand small{font-size:9px}.mark{width:30px;height:30px}.top-links{gap:13px}.top-links .contribute{display:none}.shell{padding:23px 17px 40px}.enhanced .shell{display:block}.enhanced .sidebar{display:none}.hero{padding-bottom:21px}.hero h1{font-size:49px;letter-spacing:-.06em}.hero-desc{font-size:14px}.hero-meta{gap:11px;margin:14px 0 18px}.hero-meta span+span{padding-left:11px}.searchbox{min-height:49px}.searchbox input{font-size:16px}.searchbox kbd{display:none}.enhanced .mobile-nav{display:flex;overflow:auto;gap:0;white-space:nowrap;border-bottom:1px solid var(--line);margin-top:14px;scrollbar-width:thin}.mobile-nav a{font-size:12px;color:var(--muted);padding:9px 12px 9px 0;margin-right:8px}.mobile-nav a.active{color:var(--accent);font-weight:650;border-bottom:2px solid var(--accent)}.resource-card{grid-template-columns:minmax(0,1fr) 16px;gap:6px 10px;padding:13px 3px 12px 0}.card-top{grid-column:1;grid-row:1}.resource-card .card-desc{grid-column:1;grid-row:2;font-size:13px}.card-host{display:block;grid-column:1;grid-row:3;font-size:10px}.card-arrow{grid-column:2;grid-row:1}.resource-section{margin-top:24px}.resource-section>h2{font-size:20px;gap:9px}.source h3{margin-top:16px}.footer{padding:18px 17px 24px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.resource-card:hover .card-arrow{transform:none}}
 
+.topic-nav{display:flex;flex-wrap:wrap;gap:5px 15px;padding:12px 0 0;font-size:13px;color:var(--muted)}
+.topic-nav a{padding:3px 0}.topic-nav a[aria-current=page]{color:var(--ink);font-weight:650;text-decoration:underline;text-underline-offset:5px}
+.hero.topic h1{font-size:clamp(30px,4.3vw,53px);line-height:1.22;letter-spacing:-.035em}
+.topic-back{display:inline-block;margin-bottom:12px;font-size:12px}
 </style>
 <noscript><style>.shell{display:block;max-width:960px}.hero-meta{display:none}</style></noscript>
 </head>
@@ -100,18 +105,30 @@ main{min-width:0}
 <div class="shell">
 <aside class="sidebar" aria-label="资源分类"><p class="sidebar-heading">索引 / INDEX</p><nav id="category-nav" class="nav-list" aria-label="目录"></nav><p class="side-note">学生自行维护的非官方资源索引。欢迎分享学长学姐留下的好资料。<br><a href="https://github.com/reddew651/SYSU-Resources/issues/new/choose">补充资料或反馈失效链接</a></p></aside>
 <main id="main-content">
-<section class="hero" aria-labelledby="page-title">
+<section class="hero{% if page.topic %} topic{% endif %}" aria-labelledby="page-title">
 <p class="eyebrow">SYSU RESOURCES&nbsp; / &nbsp;STUDENT-MAINTAINED INDEX</p>
+{% if page.topic %}
+<a class="topic-back" href="{{ '/' | relative_url }}">← 全部资源</a>
+<h1 id="page-title">{{ page.heading | escape }}</h1>
+<p class="hero-desc">{{ page.description | escape }}</p>
+{% else %}
 <h1 id="page-title">中大资源库</h1>
 <p class="hero-desc">中山大学课程笔记、期末复习资料、选课攻略、留学经验与免费教育资源。由学生整理，欢迎补充。</p>
+{% endif %}
+<nav class="topic-nav" aria-label="专题资源">
+{% assign topic_pages = site.pages | where: "topic", true | sort: "topic_order" %}
+{% for topic_page in topic_pages %}
+<a href="{{ topic_page.url | relative_url }}"{% if topic_page.url == page.url %} aria-current="page"{% endif %}>{{ topic_page.topic_label | escape }}</a>
+{% endfor %}
+</nav>
 <div class="hero-meta"><span><strong id="resource-count">—</strong> 项资源</span><span><strong id="category-count">—</strong> 个分类</span><span>开放投稿</span></div>
 <div class="search-tools">
-<div class="searchbox"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/></svg><input id="resource-search" type="search" autocomplete="off" placeholder="搜索课程、专业、资料或工具…" aria-label="搜索资源"><kbd aria-hidden="true">⌘ K</kbd><button class="clear" id="clear-search" type="button" hidden aria-label="清空搜索">清空</button></div>
-<div class="quick"><span>常用搜索</span><button type="button" data-query="智科">智科</button><button type="button" data-query="期末">期末复习</button><button type="button" data-query="GPA">GPA</button><button type="button" data-query="LaTeX">LaTeX</button><button type="button" data-query="免费">免费资源</button></div>
+<div class="searchbox"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/></svg><input id="resource-search" type="search" autocomplete="off" placeholder="{% if page.topic %}搜索本专题资源…{% else %}搜索课程、专业、资料或工具…{% endif %}" aria-label="搜索资源"><kbd aria-hidden="true">⌘ K</kbd><button class="clear" id="clear-search" type="button" hidden aria-label="清空搜索">清空</button></div>
+{% unless page.topic %}<div class="quick"><span>常用搜索</span><button type="button" data-query="智科">智科</button><button type="button" data-query="期末">期末复习</button><button type="button" data-query="GPA">GPA</button><button type="button" data-query="LaTeX">LaTeX</button><button type="button" data-query="免费">免费资源</button></div>{% endunless %}
 </div>
 </section>
 <nav class="mobile-nav" id="mobile-nav" aria-label="资源分类"></nav>
-<div class="result-bar"><span id="search-status" role="status" aria-live="polite">全部资源</span><a href="https://github.com/reddew651/SYSU-Resources">查看原始目录 ↗</a></div>
+<div class="result-bar"><span id="search-status" role="status" aria-live="polite">全部资源</span>{% if page.topic %}<a href="{{ '/' | relative_url }}">查看全部专题 →</a>{% else %}<a href="https://github.com/reddew651/SYSU-Resources">查看原始目录 ↗</a>{% endif %}</div>
 <div class="no-results" id="no-results" hidden><strong>没有找到匹配的资源</strong><p>试试其他课程名或更简短的关键词。</p><button type="button" id="reset-search">查看全部资源</button></div>
 <div id="source" class="source">
 {{ content }}

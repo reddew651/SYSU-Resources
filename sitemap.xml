@@ -1,4 +1,11 @@
+---
+layout: null
+---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://reddew651.github.io/SYSU-Resources/</loc></url>
+  <url><loc>{{ '/' | absolute_url | xml_escape }}</loc></url>
+  {% assign topic_pages = site.pages | where: "topic", true | sort: "topic_order" %}
+  {% for topic_page in topic_pages %}
+  <url><loc>{{ topic_page.url | absolute_url | xml_escape }}</loc></url>
+  {% endfor %}
 </urlset>
