@@ -1,15 +1,13 @@
 # 中大资源库（SYSU Resources）
 
-中山大学学生的一站式资源导航，收录课程笔记、历年试卷、期末复习资料、选课攻略、留学申请经验、GPA 换算工具、论文模板和校园服务入口。
-
-最初是自己找资料时顺手做的收藏，后来陆续补充了一些其他学院的资源。希望能帮大家少走一点弯路。欢迎同学补充，也欢迎纠错。
+中山大学学习与校园资源索引，收录课程笔记、历年试卷、期末复习资料、选课攻略、留学申请经验、GPA 换算工具、论文模板和校园服务入口。
 
 **[在线搜索全部资源](https://reddew651.github.io/SYSU-Resources/)**
 
-| 想找什么？ | 直接看专题 |
+| 资源类别 | 专题索引 |
 | --- | --- |
-| 中山大学留学申请、出国交换、GPA 换算 | [办成绩单、在读证明，查港新和欧洲申请经验](https://reddew651.github.io/SYSU-Resources/study-abroad/) |
-| 中山大学期末复习、历年试卷与选课 | [按学院找课程](https://reddew651.github.io/SYSU-Resources/courses/) · [智科](https://reddew651.github.io/SYSU-Resources/intelligent-science/) · [计算机与软件工程](https://reddew651.github.io/SYSU-Resources/computer-science/) |
+| 中山大学留学申请、出国交换、GPA 换算 | [成绩单与在读证明办理、港新及欧洲留学申请](https://reddew651.github.io/SYSU-Resources/study-abroad/) |
+| 中山大学期末复习、历年试卷与选课 | [各学院课程资料](https://reddew651.github.io/SYSU-Resources/courses/) · [智科](https://reddew651.github.io/SYSU-Resources/intelligent-science/) · [计算机与软件工程](https://reddew651.github.io/SYSU-Resources/computer-science/) |
 | 中山大学教务系统、校历、校园邮箱 | [校内办事入口](https://reddew651.github.io/SYSU-Resources/campus/) |
 | 毕业论文、实验报告、答辩 PPT | [LaTeX、Typst 与演示模板](https://reddew651.github.io/SYSU-Resources/templates/) |
 | 正版软件、学生优惠 | [MATLAB、GitHub 学生包和 JetBrains](https://reddew651.github.io/SYSU-Resources/student-benefits/) |
@@ -26,7 +24,7 @@
 
 ## 课程与复习资料
 
-以学长学姐整理的课程笔记和学习经验为主，目前理工科资料较多。往届资料仅供复习参考，注意课程版本及资料授权。
+本目录以理工科课程资料为主。往届笔记与试卷仅供参考，课程内容及考核要求以当学期教学大纲为准。
 
 ### 智能工程学院（智能科学与技术、智慧交通）、人工智能与电子信息
 
@@ -57,13 +55,13 @@
 
 | 资源 | 内容 |
 | --- | --- |
-| [中山大学课程攻略共享计划](https://azenann.github.io/sysuclass/) | 数学分析、高等代数等课程攻略，欢迎原创或授权投稿 |
+| [中山大学课程攻略共享计划](https://azenann.github.io/sysuclass/) | 数学分析、高等代数等课程攻略 |
 
-### 其他学院与学长学姐经验
+### 其他学院学习指南
 
 | 资源 | 内容 |
 | --- | --- |
-| [航空航天学院生存手册](https://yigebande.github.io/SYSU-SAA-Survival-Manual/) | 学长编写的课程学习经验、四六级、数学及编程工具、科研与校园经验；不直接提供教师课件及作业答案 |
+| [航空航天学院生存手册](https://yigebande.github.io/SYSU-SAA-Survival-Manual/) | 课程学习、大学英语四六级考试、数学与编程工具、科研及校园生活指南 |
 | [Survive-SYSU-SECE-Manual](https://github.com/Redem-cat/Survive-SYSU-SECE-Manual) | 学生整理的 EE/CS 学业、校园生活及就业经验（非官方） |
 
 ## 留学申请与绩点工具
@@ -117,7 +115,7 @@
 
 ## 正版软件与学生教育权益
 
-先看学校已采购的资源，再考虑购买个人订阅。以下入口为官方或产品方公开说明，**不承诺所有软件、功能或订阅均免费**。
+学校采购的软件及第三方教育优惠各有适用范围，使用资格、授权期限及费用以服务方公布的条款为准。
 
 | 资源 | 内容 |
 | --- | --- |
@@ -151,16 +149,14 @@
 
 ## 参与贡献
 
-有好用的课程资料、选课攻略、留学经验，或者发现链接失效，欢迎 [提交 Issue](https://github.com/reddew651/SYSU-Resources/issues/new/choose) 或 [发起 Pull Request](https://github.com/reddew651/SYSU-Resources/edit/main/README.md)。
+资源补充、内容更正及失效链接反馈可通过 [提交 Issue](https://github.com/reddew651/SYSU-Resources/issues/new/choose) 或 [发起 Pull Request](https://github.com/reddew651/SYSU-Resources/edit/main/README.md) 完成。
 
-目前理工科资源比较多，希望其他学院、校区的同学也能一起补充。投稿时请注明原始链接、适用专业或年级，以及访问条件。详细说明见 [贡献指南](https://github.com/reddew651/SYSU-Resources/blob/main/CONTRIBUTING.md)。
+提交资源时请注明原始链接、适用专业或年级，以及访问条件。详细说明见 [贡献指南](https://github.com/reddew651/SYSU-Resources/blob/main/CONTRIBUTING.md)。
 
-目前还在寻找早期选课推荐文档、中大留学经验手册及中大专用 GPA 工具的有效公开地址。
+待补充资源包括早期选课推荐文档、中大留学经验手册及中大专用 GPA 工具的公开链接。
 
 ## 说明
 
 本项目为学生自行整理的非官方资源索引，只收录链接，不搬运未经授权的资料。教务政策、毕业要求及软件许可等以官方最新通知为准。往届资料仅供合规学习参考，请勿用于违反课程考核要求。
 
 最近一次目录整理：2026-12-15。优先保留直接办事入口、独立课程资料及实用工具；同类入口合并，过时通知不单独收录。部分旧资料、校内登录服务及第三方文件仍需使用者核实。若有版权、隐私或链接问题，请通过 Issue 联系维护者。
-
-觉得有用的话，欢迎 Star 收藏或分享给同学。

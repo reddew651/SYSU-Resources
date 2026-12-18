@@ -100,19 +100,18 @@ main{min-width:0}
 <div class="top-links"><a class="contribute" href="https://github.com/reddew651/SYSU-Resources/issues/new/choose">推荐资源</a><a href="https://github.com/reddew651/SYSU-Resources"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.64-1.25-1.64-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.15 1.72 1.15 1 1.72 2.63 1.22 3.27.93.1-.73.39-1.22.71-1.5-2.5-.28-5.13-1.25-5.13-5.56 0-1.23.44-2.23 1.15-3.02-.12-.28-.5-1.43.11-2.98 0 0 .94-.3 3.09 1.15a10.8 10.8 0 0 1 5.63 0c2.15-1.45 3.09-1.15 3.09-1.15.61 1.55.23 2.7.11 2.98.71.79 1.15 1.79 1.15 3.02 0 4.32-2.63 5.27-5.14 5.55.4.35.76 1.03.76 2.08v3.1c0 .3.2.65.78.54A11.25 11.25 0 0 0 12 .75Z"/></svg>GitHub</a></div>
 </div></header>
 <div class="shell">
-<aside class="sidebar" aria-label="资源分类"><p class="sidebar-heading">按分类找</p><nav id="category-nav" class="nav-list" aria-label="目录"></nav><p class="side-note">有好用的笔记，或是碰到了打不开的链接？<br><a href="https://github.com/reddew651/SYSU-Resources/issues/new/choose">补充资料或反馈失效链接</a></p></aside>
+<aside class="sidebar" aria-label="资源分类"><p class="sidebar-heading">资源分类</p><nav id="category-nav" class="nav-list" aria-label="目录"></nav><p class="side-note"><a href="https://github.com/reddew651/SYSU-Resources/issues/new/choose">资源补充与纠错</a></p></aside>
 <main id="main-content">
 <section class="hero{% if page.topic %} topic{% endif %}" aria-labelledby="page-title">
 {% if page.topic %}
 <a class="topic-back" href="{{ '/' | relative_url }}">← 全部资源</a>
 <h1 id="page-title">{{ page.heading | escape }}</h1>
-<p class="hero-desc">{{ page.description | escape }}</p>
 {% else %}
 <h1 id="page-title">中大资源库</h1>
-<p class="hero-desc">我把在中山大学读书时常翻的笔记和网站放在了这里。找往年试卷、开成绩单、挑论文模板，都可以从这里开始。</p>
 {% endif %}
+<p class="hero-desc">{{ page.description | escape }}</p>
 <div class="search-tools">
-<div class="searchbox"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/></svg><input id="resource-search" type="search" autocomplete="off" placeholder="{% if page.topic %}搜索本专题资源…{% else %}试试「中大留学」「智科」或「历年试卷」{% endif %}" aria-label="搜索资源"><kbd aria-hidden="true">/</kbd><button class="clear" id="clear-search" type="button" hidden aria-label="清空搜索">清空</button></div>
+<div class="searchbox"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/></svg><input id="resource-search" type="search" autocomplete="off" placeholder="{% if page.topic %}搜索本专题资源…{% else %}按课程、专业或资源名称检索{% endif %}" aria-label="搜索资源"><kbd aria-hidden="true">/</kbd><button class="clear" id="clear-search" type="button" hidden aria-label="清空搜索">清空</button></div>
 </div>
 <nav class="topic-nav" aria-label="专题资源">
 {% for topic_page in topic_pages %}
@@ -122,7 +121,7 @@ main{min-width:0}
 </section>
 <nav class="mobile-nav" id="mobile-nav" aria-label="资源分类"></nav>
 <div class="result-bar"><span id="search-status" role="status" aria-live="polite">全部资源</span>{% if page.topic %}<a href="{{ '/' | relative_url }}">查看全部专题 →</a>{% else %}<a href="https://github.com/reddew651/SYSU-Resources">在 GitHub 看目录 ↗</a>{% endif %}</div>
-<div class="no-results" id="no-results" hidden><strong>没有找到匹配的资源</strong><p>试试其他课程名或更简短的关键词。</p>{% if page.topic %}<a id="search-all" href="{{ '/' | relative_url }}">在全部资源中搜索</a>{% else %}<button type="button" id="reset-search">查看全部资源</button>{% endif %}</div>
+<div class="no-results" id="no-results" hidden><strong>没有找到匹配的资源</strong><p>可更换关键词或缩短检索词。</p>{% if page.topic %}<a id="search-all" href="{{ '/' | relative_url }}">在全部资源中搜索</a>{% else %}<button type="button" id="reset-search">查看全部资源</button>{% endif %}</div>
 <div id="source" class="source">
 {{ content }}
 </div>
