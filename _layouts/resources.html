@@ -17,6 +17,8 @@
 <meta property="og:url" content="{{ canonical_path | absolute_url | escape }}">
 <meta name="theme-color" content="#f7f7f2">
 <link rel="sitemap" type="application/xml" href="{{ '/sitemap.xml' | absolute_url }}">
+{% assign topic_pages = site.pages | where: "topic", true | sort: "topic_order" %}
+<script type="application/ld+json">{% include collection.json %}</script>
 <style>
 
 :root{
@@ -113,7 +115,6 @@ main{min-width:0}
 <div class="searchbox"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/></svg><input id="resource-search" type="search" autocomplete="off" placeholder="{% if page.topic %}搜索本专题资源…{% else %}试试「中大留学」「智科」或「历年试卷」{% endif %}" aria-label="搜索资源"><kbd aria-hidden="true">/</kbd><button class="clear" id="clear-search" type="button" hidden aria-label="清空搜索">清空</button></div>
 </div>
 <nav class="topic-nav" aria-label="专题资源">
-{% assign topic_pages = site.pages | where: "topic", true | sort: "topic_order" %}
 {% for topic_page in topic_pages %}
 <a href="{{ topic_page.url | relative_url }}"{% if topic_page.url == page.url %} aria-current="page"{% endif %}>{{ topic_page.topic_label | escape }}</a>
 {% endfor %}
@@ -126,7 +127,7 @@ main{min-width:0}
 {{ content }}
 </div>
 </main></div>
-<footer class="footer"><span>中大资源库 · SYSU Resources · 非官方学生资源导航</span><span><a href="https://github.com/reddew651/SYSU-Resources">项目仓库</a> · <a href="https://github.com/reddew651/SYSU-Resources/issues/new/choose">反馈与贡献</a></span></footer>
+<footer class="footer"><span>中大资源库 · SYSU Resources · 非官方学生资源导航</span><span><a href="https://github.com/reddew651/SYSU-Resources">项目仓库</a> · <a href="{{ '/llms.txt' | relative_url }}">纯文本索引</a> · <a href="https://github.com/reddew651/SYSU-Resources/issues/new/choose">反馈与贡献</a></span></footer>
 <script>
 (function(){
   'use strict';

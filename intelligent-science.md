@@ -14,6 +14,6 @@ section_heading: "智能工程学院及相关专业课程资料"
 
 ## {{ page.section_heading }}
 
-如果正在准备大三课程，建议先查看 OpenISE 的学期目录和 sysu-junior-ise-study，再按课程名称查阅笔记。往届作业仅供学习参考，不替代当前课程要求。
+**中大智科大三有哪些课程笔记？** [OpenISE](https://openise.pages.dev/) 按学期整理了深度学习、计算机视觉、分布式计算等课程的复习建议。想对照另一届同学的笔记，可以看 [sysu-junior-ise-study](https://github.com/yemq3/sysu-junior-ise-study)。
 
 {% include topic-table.md %}

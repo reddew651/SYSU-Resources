@@ -14,6 +14,6 @@ section_heading: "校内常用入口"
 
 ## {{ page.section_heading }}
 
-如果要给申请学校寄送正式成绩单，请看[电子证明和纸质材料办理指引]({{ '/study-abroad/' | relative_url }})。教务系统里的成绩查询页一般只用来自己核对。
+**中山大学在哪选课、查课表和成绩？** 用 NetID 登录[本科教务系统](https://jwxt.sysu.edu.cn)。核对教学周看[校历](https://www.sysu.edu.cn/index/xl.htm)。留学申请需要正式成绩单时，请看[成绩证明办理指南]({{ '/study-abroad/' | relative_url }})。
 
 {% include topic-table.md %}
